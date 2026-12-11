@@ -1,16 +1,30 @@
-## Hi there 👋
+<h1 align="center"> R E J E B I U M</h1>
 
-<!--
-**Rejebium/Rejebium** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Computer Science Student | Future Developer
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me 
+I'm a first-year Multiplatform Application Development (DAM) student from Spain.
+
+Currently learning programming fundamentals and exploring the world of software development.
+
+## 📚 Currently learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,git,github,idea,vscode" />
+</p>
+
+## 🎯 Goals
+
+- Improve my programming skills.
+- Understand computer architecture.
+- Build my first personal projects.
+- Become a software developer.
+
+<p align="center">
+  <i>Learning one line of code at a time.</i>
+</p>
+
