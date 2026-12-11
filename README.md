@@ -14,7 +14,11 @@ Currently learning programming fundamentals and exploring the world of software 
 ## 📚 Currently learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,git,github,idea,vscode" />
+  <img src="https://skillicons.dev/icons?i=java,git,github,idea,vscode,css" />
+
+  <i>Programs I intend to learn soon</i>
+  
+  <img src="https://skillicons.dev/icons?i=python,javascript,mysql" />
 </p>
 
 ## 🎯 Goals
